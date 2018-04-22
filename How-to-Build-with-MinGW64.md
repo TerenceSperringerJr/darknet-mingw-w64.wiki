@@ -14,7 +14,7 @@
 }`
 
 5. in `include/darknet.h` add the following header:
-`#include <time.h>`
+:seedling: `#include <time.h>`
 
 6. open up `Run terminal` under `MinGW - W64 project` from the start menu
 
