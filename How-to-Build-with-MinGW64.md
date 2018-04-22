@@ -1,4 +1,4 @@
-1. get [MinGW64](https://sourceforge.net/projects/mingw-w64/)
+1. get [MinGW-w64](https://sourceforge.net/projects/mingw-w64/)
 
 2. run the installer for the latest working version:
 
