@@ -8,7 +8,7 @@
 
 4. `cd` to the darknet project
 
-    b. :point_right: overwrite the preinstalled version of `libwinpthread-1.dll` in the darknet\mingw_w64_dlls directory by copying from the MinGW-w64 install (should be something like `mingw-w64\x86_64-version-posix-seh-whatever\mingw64\bin`)
+    b. :point_right: overwrite the preinstalled version of `libwinpthread-1.dll` in the darknet\mingw_w64_dlls directory by copying from the MinGW-w64 install (should be somewhere like `mingw-w64\x86_64-version-posix-seh-whatever\mingw64\bin`)
 
 5. enter `mingw32-make`
 
