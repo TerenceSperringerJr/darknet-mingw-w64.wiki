@@ -1,4 +1,4 @@
-This project is an attempt to make darknet available to modern Windows OS while sticking as close as possible to the original project.
+This project is an attempt to make darknet available to modern Windows OS (tested with 7, 8, and 10 as of 4/21/2018) while sticking as close as possible to the original project.
 
 A secondary goal of this project is to isolate the necessary dependencies to run this project as a standalone executable, as well as to create a dynamically linked library (dll) to aid in development of projects that are powered by darknet.
 
