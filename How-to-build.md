@@ -23,4 +23,4 @@
 12. :tada:
 
     ![image](https://user-images.githubusercontent.com/5481209/39087315-1ec9c150-456d-11e8-8ea0-65791e1c0882.png)
-(see also `predictions.png`)
+(also check for `predictions.png`)
