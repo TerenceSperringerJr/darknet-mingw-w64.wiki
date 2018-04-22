@@ -4,17 +4,17 @@
 ![image](https://user-images.githubusercontent.com/5481209/39086609-292a72d0-4562-11e8-9cb2-32af71cda29f.png)
 
 3. in `Makefile` remove `go.o` from build:
-:fire: `#EXECOBJA=captcha.o lsd.o super.o art.o tag.o cifar.o` ~go.o~ `rnn.o segmenter.o regressor.o classifier.o coco.o yolo.o detector.o nightmare.o darknet.o`
-:seedling: `EXECOBJA=captcha.o lsd.o super.o art.o tag.o cifar.o rnn.o segmenter.o regressor.o classifier.o coco.o yolo.o detector.o nightmare.o darknet.o`
+    :fire: `#EXECOBJA=captcha.o lsd.o super.o art.o tag.o cifar.o` ~go.o~ `rnn.o segmenter.o regressor.o classifier.o coco.o yolo.o detector.o nightmare.o darknet.o`
+    :seedling: `EXECOBJA=captcha.o lsd.o super.o art.o tag.o cifar.o rnn.o segmenter.o regressor.o classifier.o coco.o yolo.o detector.o nightmare.o darknet.o`
 
 4. in `examples/darknet.c` comment out `run_go` references:
-:fire: `/*extern void run_go(int argc, char **argv);*/`
-:fire: `else if (0 == strcmp(argv[1], "go")){
+    :fire: `/*extern void run_go(int argc, char **argv);*/`
+    :fire: `else if (0 == strcmp(argv[1], "go")){
         /*run_go(argc, argv);*/
 }`
 
 5. in `include/darknet.h` add the following header:
-:seedling: `#include <time.h>`
+    :seedling: `#include <time.h>`
 
 6. open up `Run terminal` under `MinGW - W64 project` from the start menu
 
