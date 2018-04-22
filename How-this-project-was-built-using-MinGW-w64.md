@@ -1,4 +1,4 @@
-(From https://github.com/pjreddie/darknet/issues/721)
+(Original instructions from https://github.com/pjreddie/darknet/issues/721)
 
 1. get [MinGW-w64](https://sourceforge.net/projects/mingw-w64/)
 
