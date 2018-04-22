@@ -6,4 +6,4 @@ It attempts to achieve this by doing the following:
 1. Building with MinGW-w64 tools
 2. Using a modified, more Windows-friendly Makefile (Go is not supported yet)
 
-(see [How this project was built](https://github.com/TerenceSperringerJr/darknet/wiki/How-this-project-was-built-using-MinGW-w64) for more details)
+(see [How to build](https://github.com/TerenceSperringerJr/darknet/wiki/How-to-build) and [How this project was built originally](https://github.com/TerenceSperringerJr/darknet/wiki/How-this-project-was-built-using-MinGW-w64) for more details)
