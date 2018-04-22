@@ -1,4 +1,4 @@
-Welcome to the darknet wiki: unofficial MinGW-w64 edition!
+Welcome to the Darknet wiki: unofficial MinGW-w64 edition!
 
 - [About](https://github.com/TerenceSperringerJr/darknet/wiki/About)
 - [How to build](https://github.com/TerenceSperringerJr/darknet/wiki/How-to-build)
