@@ -16,7 +16,7 @@
 
 6. [shift+right click] in darknet\executables directory to `Open command window here`
 
-    b. :arrow_down: You might also want to grab a pretrained weight file and stick it in darknet\executables directory: https://pjreddie.com/media/files/yolov3.weights
+    b. :arrow_down: You might also want to grab a pretrained weight file and stick it in the darknet\executables directory: https://pjreddie.com/media/files/yolov3.weights
 
 11. run `darknet detect cfg/yolov3.cfg yolov3.weights data/dog.jpg`
 
