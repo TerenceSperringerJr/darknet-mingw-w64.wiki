@@ -4,7 +4,7 @@
 
 3. enter `mklink make.exe mingw32-make.exe`
 
-    b. you may close this command prompt
+    b. 🚪 you may close this command prompt
 
 4. open up `Run terminal` under the start menu link for MinGW-W64 project
 
