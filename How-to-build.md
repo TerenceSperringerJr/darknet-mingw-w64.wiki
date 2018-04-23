@@ -28,4 +28,4 @@
 
 ***
 ### Optional ###
-If you get sick of typing out `mingw32-make` instead of just `make`, try doing this [sidequest](https://github.com/TerenceSperringerJr/darknet-mingw-w64/wiki/How-to-invoke-'mingw32-make'-with-just-'make')
+:scroll: If you get sick of typing out `mingw32-make` instead of just `make`, try doing this [sidequest](https://github.com/TerenceSperringerJr/darknet-mingw-w64/wiki/How-to-invoke-'mingw32-make'-with-just-'make')
