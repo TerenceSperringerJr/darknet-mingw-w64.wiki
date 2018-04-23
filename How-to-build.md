@@ -10,7 +10,7 @@
 
     b. :point_right: overwrite the preinstalled version of `libwinpthread-1.dll` in the darknet\mingw_w64_dlls directory by copying from the MinGW-w64 install (should be somewhere like `mingw-w64\x86_64-version-posix-seh-whatever\mingw64\bin`)
 
-5. enter `mingw32-make`
+5. *enter [`mingw32-make`](https://github.com/TerenceSperringerJr/darknet-mingw-w64/wiki/How-to-build#optional)
 
     b. :door: when it finishes building you can close the terminal window as you won't need it after the next steps
 
