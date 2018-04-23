@@ -24,3 +24,8 @@
 
     ![image](https://user-images.githubusercontent.com/5481209/39087315-1ec9c150-456d-11e8-8ea0-65791e1c0882.png)
 (also check for `predictions.png`)
+
+
+***
+### Optional ###
+If you get sick of typing out `mingw32-make` instead of just `make`, [try doing this](https://github.com/TerenceSperringerJr/darknet-mingw-w64/wiki/How-to-invoke-'mingw32-make'-with-just-'make')
