@@ -1,6 +1,6 @@
 1. open up a new command prompt by `Run as administrator`
 
-2. cd to the MinGW-W64 install's bin directory (something like `...\mingw-w64\x86_64-version-posix-seh-revision\mingw64\bin`)
+2. `cd` to the MinGW-W64 install's bin directory (something like `...\mingw-w64\x86_64-version-posix-seh-revision\mingw64\bin`)
 
 3. enter `mklink make.exe mingw32-make.exe`
 
